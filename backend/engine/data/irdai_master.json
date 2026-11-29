@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "circular_ref": "IRDAI Master Circular on Standardization of Health Insurance Products (Annexure I — Lists I to IV)",
+    "version": "2024.1"
+  },
+  "lists": {
+    "irdai_list_1_optional": {
+      "title": "IRDAI List I — Optional / Consumables Items",
+      "clause_citation": "IRDAI Non-Payable Annexure I, List I (Payable ONLY if Consumables Cover Rider is active)",
+      "payable_with_consumables_rider": true,
+      "items": [
+        {"code": "L1_01", "canonical_name": "Surgical / Examination Gloves", "aliases": ["glv", "gloves", "glv ster", "sterile gloves", "exam gloves", "nitrile gloves"]},
+        {"code": "L1_02", "canonical_name": "Face Mask / N95 / PPE Kit", "aliases": ["mask", "face mask", "n95", "ppe", "ppe kit", "3 ply mask", "surgical mask"]},
+        {"code": "L1_03", "canonical_name": "Nebulisation Kit", "aliases": ["neb kit", "nebulizer kit", "nebulisation kit", "neb mask", "neb set"]},
+        {"code": "L1_04", "canonical_name": "Abdominal Binder / Lumbar Belt / Brace", "aliases": ["abdominal belt", "lumbar belt", "knee brace", "cervical collar", "crepe bandage", "arm sling"]},
+        {"code": "L1_05", "canonical_name": "Thermometer / Spirometer", "aliases": ["thermometer", "digital thermometer", "spirometer", "incentive spirometer"]},
+        {"code": "L1_06", "canonical_name": "Urine Container / Bed Pan / Urinal", "aliases": ["urinal", "bed pan", "urine pot", "sputum cup", "kidney tray"]},
+        {"code": "L1_07", "canonical_name": "Disposable Apron / Shoe Cover / Cap", "aliases": ["shoe cover", "bouffant cap", "surgeon cap", "plastic apron", "disposable gown"]}
+      ]
+    },
+    "irdai_list_2_room_subsumed": {
+      "title": "IRDAI List II — Items Subsumed into Room Charges",
+      "clause_citation": "IRDAI Non-Payable Annexure I, List II (Subsumed in Room Rent — Non-Payable)",
+      "payable_with_consumables_rider": false,
+      "items": [
+        {"code": "L2_01", "canonical_name": "Admission Kit / Welcome Kit", "aliases": ["admn kit", "admission kit", "patient kit", "welcome kit", "toiletries kit"]},
+        {"code": "L2_02", "canonical_name": "Toiletries / Tissue / Sanitizer", "aliases": ["handwash", "sanitizer", "sterillium", "tissue box", "wet wipes", "toothpaste", "soap"]},
+        {"code": "L2_03", "canonical_name": "Attendant / Visitor Diet & Pass Charges", "aliases": ["attndt diet", "attendant diet", "attendant food", "visitor pass", "attendant pass", "extra meal"]},
+        {"code": "L2_04", "canonical_name": "Housekeeping / Linen / Laundry Charges", "aliases": ["housekeeping", "linen chrg", "laundry", "bed sheet", "bio waste", "biomedical waste"]},
+        {"code": "L2_05", "canonical_name": "In-Room Entertainment / Luxury Charges", "aliases": ["tv chrg", "wifi chrg", "telephone chrg", "mineral water", "bottled water"]}
+      ]
+    },
+    "irdai_list_3_procedure_subsumed": {
+      "title": "IRDAI List III — Items Subsumed into Procedure Charges",
+      "clause_citation": "IRDAI Non-Payable Annexure I, List III (Subsumed in Procedure/OT Charges — Non-Payable)",
+      "payable_with_consumables_rider": false,
+      "items": [
+        {"code": "L3_01", "canonical_name": "Gauze / Cotton / Absorbent Swabs", "aliases": ["gauze", "gauze swab", "cotton roll", "surgical cotton", "mop pad", "sponge"]},
+        {"code": "L3_02", "canonical_name": "Surgical Blades / Scalpels", "aliases": ["surg blade", "surgical blade", "scalpel blade", "blade no 15", "blade no 11"]},
+        {"code": "L3_03", "canonical_name": "Surgical Tape / Micropore / Plasters", "aliases": ["micropore", "dynaplast", "surgical tape", "adhesive tape", "tegaderm"]},
+        {"code": "L3_04", "canonical_name": "OT Drapes / Scrub Solution / Electrodes", "aliases": ["surgical drape", "ot drape", "betadine scrub", "ecg electrode", "jelly", "ultrasound gel"]}
+      ]
+    },
+    "irdai_list_4_treatment_subsumed": {
+      "title": "IRDAI List IV — Items Subsumed into Costs of Treatment",
+      "clause_citation": "IRDAI Non-Payable Annexure I, List IV (Administrative / Treatment-Subsumed — Non-Payable)",
+      "payable_with_consumables_rider": false,
+      "items": [
+        {"code": "L4_01", "canonical_name": "Registration / Admission / MRD File Charges", "aliases": ["reg chrg", "mrd chrg", "mrd/reg chrg", "registration fee", "admission fee", "file charges", "tpa processing fee"]},
+        {"code": "L4_02", "canonical_name": "Alcohol Swabs / Spirit Swabs", "aliases": ["alc swab", "alcohol swab", "spirit swab", "prep pad"]},
+        {"code": "L4_03", "canonical_name": "Medical Certificate / Photocopy / Documentation", "aliases": ["documentation chrg", "discharge summary fee", "photocopy", "medical record fee"]},
+        {"code": "L4_04", "canonical_name": "Routine Nursing / Injection Administration Fee", "aliases": ["injection chrg", "iv cannulation chrg", "dressing chrg ward", "sugar strip", "glucometer strip"]}
+      ]
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "tpa_upload_scenarios": [
+    {
+      "file": "01_tpa_discharge_appendectomy_room_upgrade.pdf",
+      "workspace": "TPA Adjudicator Desk",
+      "claim_stage": "final_discharge",
+      "policy_id": "POL_GOLD_5L",
+      "hospital_id": "APOLLO_METRO_01",
+      "what_it_demonstrates": "50% room-rent proportionate deduction (exempting ₹24k MRP pharmacy), IRDAI Lists I-IV, duplicate CBC, unbundled Pulse Oximeter, USG SOC tariff excess, Amber misc item, and 0ms Consumables Rider ON/OFF toggle."
+    },
+    {
+      "file": "02_tpa_preauth_cholecystitis_missing_docs.pdf",
+      "workspace": "TPA Adjudicator Desk",
+      "claim_stage": "pre_auth",
+      "policy_id": "POL_CARE_5L_FLEX",
+      "hospital_id": "APOLLO_METRO_01",
+      "what_it_demonstrates": "Gemini Decision 1 instantly detects missing USG Abdomen report and missing Titanium Clip MRP sticker, routing to query_missing_documents and auto-drafting a polite Hospital Query Letter."
+    },
+    {
+      "file": "03_tpa_discharge_cataract_senior_ped.pdf",
+      "workspace": "TPA Adjudicator Desk",
+      "claim_stage": "final_discharge",
+      "policy_id": "POL_SENIOR_5L",
+      "hospital_id": "FORTIS_PPN_02",
+      "what_it_demonstrates": "Mines 'k/c/o HTN x 5 yrs' and 'blurring of vision since 18 months' from clinical notes, triggers 2-year Cataract waiting-period blocker (14-month tenure), and lets adjudicator waive wait to preview ₹40,000 sub-limit + 20% senior co-pay."
+    },
+    {
+      "file": "04_tpa_enhancement_dengue_icu_stay.pdf",
+      "workspace": "TPA Adjudicator Desk",
+      "claim_stage": "enhancement",
+      "policy_id": "POL_GOLD_5L",
+      "hospital_id": "APOLLO_METRO_01",
+      "what_it_demonstrates": "Stage B Interim Enhancement: Dengue A91 with 2 days ICU (₹14k/day vs ₹10k ICU cap) + 2 days normal ward (₹5k within cap, so ZERO normal-ward proportionate cut!), SDP platelets & pharmacy exempt, Pre-Auth Reserve ₹45k vs Running Bill ₹1,19,900 delta."
+    }
+  ],
+  "customer_option1_policy_xray_upload": {
+    "file": "05_customer_policy_suraksha_gold_5l_traps.pdf",
+    "workspace": "Customer Policy Shield -> Option 1: Policy Fine-Print X-Ray",
+    "what_it_demonstrates": "Flags 1% room-rent cap & proportionate trap, 15% mandatory co-pay, excluded consumables rider, ₹40k Cataract sub-limit, builds waiting-period unlock calendar, saves parsed policy to DB."
+  },
+  "customer_option2_simulator_inputs": {
+    "policy_id": "POL_GOLD_5L",
+    "planned_procedure_name": "Laparoscopic Appendectomy",
+    "icd10_code": "K35.80",
+    "stay_days": 3,
+    "estimated_total_bill": 150000,
+    "chosen_daily_room_rent": 10000
+  },
+  "stateful_copilot_demo_prompts": [
+    "Why was the ₹24,000 pharmacy bill exempted from the 50% room-rent proportionate cut?",
+    "List every duplicate, unbundled, and SOC tariff deduction we should negotiate with the hospital billing desk.",
+    "Write a short, empathetic WhatsApp message in Hindi and English explaining the exact out-of-pocket breakdown to the patient's family."
+  ]
+}

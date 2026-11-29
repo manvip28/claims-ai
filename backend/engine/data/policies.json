@@ -1,0 +1,115 @@
+{
+  "policies": {
+    "POL_GOLD_5L": {
+      "policy_id": "POL_GOLD_5L",
+      "policy_name": "Suraksha Health Gold — ₹5,00,000 Individual",
+      "insurer": "Bharat General Insurance Co. Ltd.",
+      "base_sum_insured": 500000,
+      "available_sum_insured": 500000,
+      "policy_inception_date": "2023-04-15",
+      "policy_start_date": "2026-04-15",
+      "policy_end_date": "2027-04-14",
+      "continuous_coverage_days": 1310,
+      "room_rent_rule": {
+        "mode": "percent_of_si",
+        "percent": 0.01,
+        "daily_cap": 5000,
+        "eligible_category": "Single Private A/C Room (Max 1% of SI = ₹5,000/day)",
+        "clause_citation": "Policy Clause 2.1(a) & 2.1(b) — Room Rent Cap (1% of SI) & Proportionate Deduction on Associated Medical Expenses"
+      },
+      "icu_rent_rule": {
+        "mode": "percent_of_si",
+        "percent": 0.02,
+        "daily_cap": 10000,
+        "clause_citation": "Policy Clause 2.2 — ICU Rent Limit (2% of SI = ₹10,000/day)"
+      },
+      "consumables_rider_active": false,
+      "voluntary_deductible": 0,
+      "age_copay_pct": 0.0,
+      "zone_copay_pct": 0.0,
+      "waiting_periods": {
+        "initial_days": 30,
+        "specific_illness_days": 730,
+        "ped_days": 1095
+      },
+      "specific_illness_icd10_prefixes": ["H25", "H26", "K40", "K41", "K42", "K43", "K80", "K81", "K64", "M16", "M17", "N20", "N40"],
+      "disease_sublimits": {
+        "H25": {"name": "Cataract Sub-Limit (Per Eye)", "cap": 40000, "clause_citation": "Policy Clause 3.4(a) — Cataract capped at ₹40,000/eye"},
+        "H26": {"name": "Cataract Sub-Limit (Per Eye)", "cap": 40000, "clause_citation": "Policy Clause 3.4(a) — Cataract capped at ₹40,000/eye"},
+        "K40": {"name": "Hernia Repair Sub-Limit", "cap": 65000, "clause_citation": "Policy Clause 3.4(b) — Hernia Repair capped at ₹65,000"}
+      }
+    },
+    "POL_CARE_5L_FLEX": {
+      "policy_id": "POL_CARE_5L_FLEX",
+      "policy_name": "Arogya Flexi Shield — ₹5,00,000 (Consumables Rider Active)",
+      "insurer": "Bharat General Insurance Co. Ltd.",
+      "base_sum_insured": 500000,
+      "available_sum_insured": 500000,
+      "policy_inception_date": "2022-08-01",
+      "policy_start_date": "2026-08-01",
+      "policy_end_date": "2027-07-31",
+      "continuous_coverage_days": 1575,
+      "room_rent_rule": {
+        "mode": "fixed_cap",
+        "daily_cap": 7500,
+        "eligible_category": "Single Private Room (Up to ₹7,500/day)",
+        "clause_citation": "Policy Clause 2.1 — Room Rent Limit ₹7,500/day & Proportionate Deduction"
+      },
+      "icu_rent_rule": {
+        "mode": "fixed_cap",
+        "daily_cap": 15000,
+        "clause_citation": "Policy Clause 2.2 — ICU Limit ₹15,000/day"
+      },
+      "consumables_rider_active": true,
+      "voluntary_deductible": 0,
+      "age_copay_pct": 0.0,
+      "zone_copay_pct": 0.0,
+      "waiting_periods": {
+        "initial_days": 30,
+        "specific_illness_days": 730,
+        "ped_days": 1095
+      },
+      "specific_illness_icd10_prefixes": ["H25", "H26", "K40", "K80", "K81", "M16", "M17"],
+      "disease_sublimits": {
+        "K80": {"name": "Cholecystectomy Surgical Cap", "cap": 85000, "clause_citation": "Policy Clause 3.4(c) — Gallbladder surgery capped at ₹85,000"},
+        "K81": {"name": "Cholecystectomy Surgical Cap", "cap": 85000, "clause_citation": "Policy Clause 3.4(c) — Gallbladder surgery capped at ₹85,000"}
+      }
+    },
+    "POL_SENIOR_5L": {
+      "policy_id": "POL_SENIOR_5L",
+      "policy_name": "Varishta Senior Care — ₹5,00,000 (20% Co-Pay, Year 2)",
+      "insurer": "Bharat General Insurance Co. Ltd.",
+      "base_sum_insured": 500000,
+      "available_sum_insured": 420000,
+      "policy_inception_date": "2025-09-15",
+      "policy_start_date": "2026-09-15",
+      "policy_end_date": "2027-09-14",
+      "continuous_coverage_days": 430,
+      "room_rent_rule": {
+        "mode": "fixed_cap",
+        "daily_cap": 5000,
+        "eligible_category": "Single Standard Room (Max ₹5,000/day)",
+        "clause_citation": "Policy Clause 2.1 — Room Rent Cap ₹5,000/day"
+      },
+      "icu_rent_rule": {
+        "mode": "fixed_cap",
+        "daily_cap": 10000,
+        "clause_citation": "Policy Clause 2.2 — ICU Cap ₹10,000/day"
+      },
+      "consumables_rider_active": false,
+      "voluntary_deductible": 0,
+      "age_copay_pct": 0.20,
+      "zone_copay_pct": 0.0,
+      "waiting_periods": {
+        "initial_days": 30,
+        "specific_illness_days": 730,
+        "ped_days": 1095
+      },
+      "specific_illness_icd10_prefixes": ["H25", "H26", "K40", "K80", "K81", "K64", "M16", "M17", "N40"],
+      "disease_sublimits": {
+        "H25": {"name": "Cataract Sub-Limit (Per Eye)", "cap": 40000, "clause_citation": "Policy Clause 3.4(a) — Cataract capped at ₹40,000/eye"},
+        "H26": {"name": "Cataract Sub-Limit (Per Eye)", "cap": 40000, "clause_citation": "Policy Clause 3.4(a) — Cataract capped at ₹40,000/eye"}
+      }
+    }
+  }
+}

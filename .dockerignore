@@ -1,0 +1,12 @@
+.git
+.env
+.pytest_cache
+__pycache__
+*.pyc
+claimlens.db
+demo_video
+uploads
+frontend
+docs
+tests
+data

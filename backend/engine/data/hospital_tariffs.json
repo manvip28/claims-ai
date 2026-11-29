@@ -1,0 +1,38 @@
+{
+  "hospitals": {
+    "APOLLO_METRO_01": {
+      "hospital_id": "APOLLO_METRO_01",
+      "hospital_name": "Lifeline Metro Multispeciality Hospital, Mumbai",
+      "network_tier": "PPN Tier-1 Metro (SOC Fee-for-Service + Bundled Rules)",
+      "clause_citation": "TPA-Hospital Network MoU Schedule B (Agreed SOC Tariff 2026)",
+      "soc_unit_caps": {
+        "USG_ABDOMEN": {"name": "USG Whole Abdomen", "agreed_rate": 2200},
+        "CBC": {"name": "Complete Blood Count (CBC)", "agreed_rate": 600},
+        "SURGEON_LAP_APPENDECTOMY": {"name": "Surgeon Fee — Laparoscopic Appendectomy", "agreed_rate": 40000},
+        "OT_LAP_MAJOR": {"name": "Operation Theatre Charges (Laparoscopic)", "agreed_rate": 20000}
+      },
+      "unbundled_room_or_package_keys": {
+        "PULSE_OXIMETER": "Pulse Oximeter / Cardiac Monitor is bundled inside Room/OT tariff per Network MoU Clause 4.2",
+        "MONITOR_CHRG": "Bedside Monitor charge is bundled inside Room/ICU tariff per Network MoU Clause 4.2",
+        "WARD_DRESSING": "Routine Ward Dressing is bundled inside Room/Nursing charges per Network MoU Clause 4.4"
+      },
+      "duplicate_check_keys": ["CBC", "USG_ABDOMEN", "LFT", "RFT", "CHEST_XRAY", "ECG"]
+    },
+    "FORTIS_PPN_02": {
+      "hospital_id": "FORTIS_PPN_02",
+      "hospital_name": "Sunrise Care Super Speciality Hospital, Bengaluru",
+      "network_tier": "GIPSA PPN Surgical Package Network",
+      "clause_citation": "GIPSA PPN Surgical Package Schedule 2026",
+      "soc_unit_caps": {
+        "USG_ABDOMEN": {"name": "USG Abdomen & Pelvis", "agreed_rate": 2000},
+        "CBC": {"name": "Complete Blood Count", "agreed_rate": 550},
+        "PHACO_CATARACT_PKG": {"name": "PPN Phacoemulsification w/ Standard Foldable IOL", "agreed_rate": 42000}
+      },
+      "unbundled_room_or_package_keys": {
+        "PULSE_OXIMETER": "Pulse Oximeter bundled in PPN surgical package",
+        "BIOMETRY_SCAN": "A-Scan Biometry bundled in PPN Cataract Package"
+      },
+      "duplicate_check_keys": ["CBC", "USG_ABDOMEN", "ECG"]
+    }
+  }
+}

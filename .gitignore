@@ -1,0 +1,17 @@
+docs/
+*.pyc
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+node_modules/
+.next/
+dist/
+*.egg-info/
+claimlens.db
+uploads/
+demo_video/
+cloudbuild.tmp.yaml
